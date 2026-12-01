@@ -1,0 +1,18 @@
+
+# API Keys y secretos
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
